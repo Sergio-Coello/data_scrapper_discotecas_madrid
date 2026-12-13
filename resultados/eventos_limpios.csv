@@ -1,0 +1,124 @@
+﻿fecha,nombre_evento,discoteca,ciudad,hora,precio_desde_eur,condicion_lista_gratis,edad_minima,generos,archivo_origen,dia_semana,tipo_lista,grupo_sala
+2026-12-13,JAY WHEELER x FITZ,Fitz,Madrid,00:00,60,,18,,fitz.csv,Dom,Sin anuncio,Fitz
+2026-12-14,FITZ x One World by ESN - Write on me,Fitz,Madrid,00:00,10,LISTA GRATIS HASTA 01:00,18,,fitz.csv,Lun,General,Fitz
+2026-12-15,Martes Fitz,Fitz,Madrid,00:00,10,LISTA GRATIS HASTA 00:30,18,,fitz.csv,Mar,General,Fitz
+2026-12-16,Miércoles Fitz,Fitz,Madrid,00:00,10,LISTA GRATIS HASTA 00:30,18,,fitz.csv,Mié,General,Fitz
+2026-12-17,SHARK™🦈 x FITZ,Fitz,Madrid,00:00,25,,20,REGGAETON | COMERCIAL | OLD-SCHOOL,fitz.csv,Jue,Sin anuncio,Fitz
+2026-12-18,Viernes FITZ,Fitz,Madrid,00:00,,LISTA GRATIS HASTA 01:00,22,,fitz.csv,Vie,General,Fitz
+2026-12-19,LES CASTIZOS x FITZ,Fitz,Madrid,00:00,25,LISTA GRATIS HASTA 00:30,22,,fitz.csv,Sáb,General,Fitz
+2026-12-20,Domingo FITZ,Fitz,Madrid,00:00,20,CHICAS GRATIS HASTA 01:30,18,,fitz.csv,Dom,Solo chicas,Fitz
+2026-12-21,FITZ x One World by ESN - End of exams,Fitz,Madrid,00:00,10,LISTA GRATIS HASTA 01:00,18,,fitz.csv,Lun,General,Fitz
+2026-12-22,FITZ FIN DE EXÁMENES SURPRISE ARTIST 🎅🏼,Fitz,Madrid,00:00,18,CHICAS GRATIS HASTA 01:00,19,,fitz.csv,Mar,Solo chicas,Fitz
+2026-12-23,Miércoles Fitz,Fitz,Madrid,00:00,10,LISTA GRATIS HASTA 00:30,18,,fitz.csv,Mié,General,Fitz
+2026-12-24,Jueves FITZ,Fitz,Madrid,00:00,20,LISTA GRATIS HASTA 00:30,20,,fitz.csv,Jue,General,Fitz
+2026-12-25,Viernes FITZ,Fitz,Madrid,00:00,,LISTA GRATIS HASTA 01:00,22,,fitz.csv,Vie,General,Fitz
+2026-12-26,Sábado FITZ,Fitz,Madrid,00:00,25,LISTA GRATIS HASTA 00:30,22,,fitz.csv,Sáb,General,Fitz
+2026-12-27,Domingo FITZ,Fitz,Madrid,00:00,20,CHICAS GRATIS HASTA 01:30,18,,fitz.csv,Dom,Solo chicas,Fitz
+2026-12-28,FITZ x One World by ESN - Pre-Campanadas,Fitz,Madrid,00:00,10,LISTA GRATIS HASTA 01:00,18,,fitz.csv,Lun,General,Fitz
+2026-12-29,BRESH x FITZ,Fitz,Madrid,00:00,25,,18,,fitz.csv,Mar,Sin anuncio,Fitz
+2026-12-30,Miércoles Fitz,Fitz,Madrid,00:00,10,LISTA GRATIS HASTA 00:30,18,,fitz.csv,Mié,General,Fitz
+2026-12-31,NEW YEAR`S EVE x FITZ,Fitz,Madrid,00:00,50,,20,,fitz.csv,Jue,Sin anuncio,Fitz
+2027-01-01,JOSEPH CAPRIATI x FITZ,Fitz,Madrid,18:00,40,,18,,fitz.csv,Vie,Sin anuncio,Fitz
+2026-12-15,Martes VANDIDO,Vandido,Madrid,00:00,15,LISTA GRATIS HASTA 01:00,18,,vandido.csv,Mar,General,Vandido
+2026-12-17,Jueves VANDIDO,Vandido,Madrid,00:00,25,LISTA GRATIS HASTA 01:30,21,,vandido.csv,Jue,General,Vandido
+2026-12-18,Viernes VANDIDO,Vandido,Madrid,00:00,25,LISTA GRATIS HASTA 01:30,26,,vandido.csv,Vie,General,Vandido
+2026-12-19,Sábado VANDIDO,Vandido,Madrid,00:00,25,LISTA GRATIS HASTA 01:30,26,,vandido.csv,Sáb,General,Vandido
+2026-12-21,Christmas by CALABROTE 🎅🏼 Golden Room,Vandido,Madrid,00:00,15,CHICAS GRATIS HASTA 01:00,20,,vandido.csv,Lun,Solo chicas,Vandido
+2026-12-21,VANDIDO FIN EXÁMENES COMILLAS,Vandido,Madrid,00:00,18,,20,,vandido.csv,Lun,Sin anuncio,Vandido
+2026-12-22,Martes VANDIDO,Vandido,Madrid,00:00,15,LISTA GRATIS HASTA 00:30,18,,vandido.csv,Mar,General,Vandido
+2026-12-24,Jueves VANDIDO,Vandido,Madrid,00:00,18,LISTA GRATIS HASTA 01:30,21,,vandido.csv,Jue,General,Vandido
+2026-12-25,Viernes VANDIDO,Vandido,Madrid,00:00,20,LISTA GRATIS HASTA 01:30,26,,vandido.csv,Vie,General,Vandido
+2026-12-26,Sábado VANDIDO,Vandido,Madrid,00:00,25,LISTA GRATIS HASTA 01:30,26,,vandido.csv,Sáb,General,Vandido
+2026-12-29,Martes VANDIDO,Vandido,Madrid,00:00,15,LISTA GRATIS HASTA 00:30,18,,vandido.csv,Mar,General,Vandido
+2026-12-31,NEW YEAR`S EVE x VANDIDO,Vandido,Madrid,00:00,50,,26,,vandido.csv,Jue,Sin anuncio,Vandido
+2026-12-17,SAINT CLUB X ROOKIES,Saint Club,Madrid,00:00,12,LISTA GRATIS HASTA 01:00,18,HOUSE | AFRO-HOUSE,saint-club.csv,Jue,General,SAINT CLUB
+2026-12-18,SAINT CLUB FRIDAYS,Saint Club,Madrid,00:00,20,LISTA GRATIS HASTA 01:00,18,HOUSE | AFRO-HOUSE,saint-club.csv,Vie,General,SAINT CLUB
+2026-12-18,GITANO X SAINT CLUB,Saint Club,Madrid,17:00,25,,35,,saint-club.csv,Vie,Sin anuncio,SAINT CLUB
+2026-12-19,SANDANZA,Saint Club,Madrid,00:00,40,,21,,saint-club.csv,Sáb,Sin anuncio,SAINT CLUB
+2026-12-19,Tardeo Yatengoplan x SaintClub,Saint Club,Madrid,18:00,,LISTA GRATIS HASTA 20:00,23,,saint-club.csv,Sáb,General,SAINT CLUB
+2026-12-24,NOCHEBUENA X SAINT CLUB,Saint Club,Madrid,00:00,20,,18,HOUSE | AFRO-HOUSE | COMERCIAL,saint-club.csv,Jue,Sin anuncio,SAINT CLUB
+2026-12-25,SAINT CLUB FRIDAYS,Saint Club,Madrid,00:00,20,LISTA GRATIS HASTA 01:00,18,HOUSE | AFRO-HOUSE,saint-club.csv,Vie,General,SAINT CLUB
+2026-12-26,Tardeo Yatengoplan x SaintClub,Saint Club,Madrid,18:00,,LISTA GRATIS HASTA 20:00,23,,saint-club.csv,Sáb,General,SAINT CLUB
+2026-12-31,MASAKA NOCHE VIEJA X SAINT CLUB,Saint Club,Madrid,00:00,40,,18,HOUSE | AFRO-HOUSE | COMERCIAL,saint-club.csv,Jue,Sin anuncio,SAINT CLUB
+2026-12-15,CHARGERRR JOY ESLAVA,Joy Eslava,Madrid,01:00,20,LISTA GRATIS HASTA 02:00,21,COMERCIAL | HITS,joy-eslava.csv,Mar,General,JOY ESLAVA
+2026-12-16,MIERCOLES JOY ESLAVA,Joy Eslava,Madrid,23:00,20,LISTA GRATIS HASTA 01:00,18,COMERCIAL | HITS,joy-eslava.csv,Mié,General,JOY ESLAVA
+2026-12-18,VIERNES JOY ESLAVA,Joy Eslava,Madrid,02:00,20,LISTA GRATIS HASTA 03:00,21,COMERCIAL | HITS,joy-eslava.csv,Vie,General,JOY ESLAVA
+2026-12-19,SABADO JOY ESLAVA,Joy Eslava,Madrid,00:00,20,LISTA GRATIS HASTA 01:00,21,COMERCIAL | HITS,joy-eslava.csv,Sáb,General,JOY ESLAVA
+2026-12-23,MIERCOLES JOY ESLAVA,Joy Eslava,Madrid,23:00,20,LISTA GRATIS HASTA 01:00,18,COMERCIAL | HITS,joy-eslava.csv,Mié,General,JOY ESLAVA
+2026-12-24,NOCHEBUENA JOY ESLAVA,Joy Eslava,Madrid,01:00,35,,21,COMERCIAL | HITS | REGGAETON,joy-eslava.csv,Jue,Sin anuncio,JOY ESLAVA
+2026-12-25,VIERNES JOY ESLAVA,Joy Eslava,Madrid,00:00,20,LISTA GRATIS HASTA 01:30,21,COMERCIAL | HITS,joy-eslava.csv,Vie,General,JOY ESLAVA
+2026-12-25,Tardeo de Navidad: WELCOME 80s 90s en Joy Eslava,Joy Eslava,Madrid,18:30,15,,18,,joy-eslava.csv,Vie,Sin anuncio,JOY ESLAVA
+2026-12-26,SABADO JOY ESLAVA,Joy Eslava,Madrid,00:00,20,LISTA GRATIS HASTA 01:00,21,COMERCIAL | HITS,joy-eslava.csv,Sáb,General,JOY ESLAVA
+2026-12-30,MIERCOLES JOY ESLAVA,Joy Eslava,Madrid,23:00,20,LISTA GRATIS HASTA 01:00,18,COMERCIAL | HITS,joy-eslava.csv,Mié,General,JOY ESLAVA
+2026-12-31,NOCHEVIEJA JOY ESLAVA,Joy Eslava,Madrid,01:00,60,,21,COMERCIAL | HITS | REGGAETON,joy-eslava.csv,Jue,Sin anuncio,JOY ESLAVA
+2027-01-01,VIERNES JOY ESLAVA,Joy Eslava,Madrid,00:00,20,LISTA GRATIS HASTA 01:30,21,COMERCIAL | HITS,joy-eslava.csv,Vie,General,JOY ESLAVA
+2026-12-13,Domingo Bonded,Bonded,Madrid,00:00,12,LISTA GRATIS HASTA 01:30,18,TECH-HOUSE,otras-discotecas.csv,Dom,General,Otras discotecas
+2026-12-13,ØRIGEN - Domingo Bonded,Bonded,Madrid,00:00,15,LISTA GRATIS HASTA 01:30,18,TECH-HOUSE,otras-discotecas.csv,Dom,General,Otras discotecas
+2026-12-13,CALLE 365 by MADRID NO DESCANSA,CALLE 365,Madrid,18:00,16,LISTA GRATIS HASTA 20:30,18,,otras-discotecas.csv,Dom,General,Otras discotecas
+2026-12-13,SUNDAY HOUSE CLUB,Bonded,Madrid,19:30,10,LISTA GRATIS HASTA 21:00,18,PROGRESSIVE-HOUSE,otras-discotecas.csv,Dom,General,Otras discotecas
+2026-12-14,SALA DE DESPECHO by Madrid No Descansa,SALA DE DESPECHO.,Madrid,20:00,,LISTA GRATIS HASTA 23:30,18,,otras-discotecas.csv,Lun,General,Otras discotecas
+2026-12-15,MARTES SALVAJE,SLVJ,Madrid,23:45,12,LISTA GRATIS HASTA 01:30,18,,otras-discotecas.csv,Mar,General,Otras discotecas
+2026-12-16,MIÉRCOLES COPERNICO | Nochevieja Universitaria,Copérnico,Madrid,00:00,15,,18,,otras-discotecas.csv,Mié,Sin anuncio,Otras discotecas
+2026-12-16,AFTERPARTY - MAPFRE RE,Chamán,Madrid,18:00,,,,,otras-discotecas.csv,Mié,Sin anuncio,Otras discotecas
+2026-12-16,Miércoles 16 dic CHRISMAS HOUSE PARTY,Cats,Madrid,21:00,15,LISTA GRATIS HASTA 23:00,18,AFRO-HOUSE,otras-discotecas.csv,Mié,General,Otras discotecas
+2026-12-17,B12 - ENTRADAS,B12,Madrid,00:00,15,,18,,otras-discotecas.csv,Jue,Sin anuncio,Otras discotecas
+2026-12-17,FIN DE EXAMENES DESCUIDO x CRISTO SOCIAL CLUB,Cristo Social Club,Madrid,00:00,12,LISTA GRATIS HASTA 01:30,18,,otras-discotecas.csv,Jue,General,Otras discotecas
+2026-12-17,JUEVES BONDED,Bonded,Madrid,00:00,20,LISTA GRATIS HASTA 01:00,18,,otras-discotecas.csv,Jue,General,Otras discotecas
+2026-12-17,PERRAERA | FIN DE EXÁMENES,Cristo Social Club,Madrid,00:00,12,LISTA GRATIS HASTA 01:30,18,,otras-discotecas.csv,Jue,General,Otras discotecas
+2026-12-17,CHANGO - FIN DE EXAMENES,Changó Club,Madrid,00:45,12,CHICAS GRATIS HASTA 01:15,18,,otras-discotecas.csv,Jue,Solo chicas,Otras discotecas
+2026-12-17,FIN DE EXÁMENES x JUEVES POSH ⭐️,Posh,Madrid,23:45,15,,18,,otras-discotecas.csv,Jue,Sin anuncio,Otras discotecas
+2026-12-17,JUEVES Last Night X Mon - F*CK EXAMS,Mon,Madrid,23:45,12,,18,HITS | REGGAETON | POP,otras-discotecas.csv,Jue,Sin anuncio,Otras discotecas
+2026-12-18,AURA - FIN EXAMENES,Changó Club,Madrid,00:00,18,,18,,otras-discotecas.csv,Vie,Sin anuncio,Otras discotecas
+2026-12-18,B12 - ENTRADAS,B12,Madrid,00:00,20,,18,,otras-discotecas.csv,Vie,Sin anuncio,Otras discotecas
+2026-12-18,CHAMAN FIN EXÁMENES ONLYNIGHTS x BNM,Chamán,Madrid,00:00,18,,18,,otras-discotecas.csv,Vie,Sin anuncio,Otras discotecas
+2026-12-18,GRADUACION ETSIDI,Sala Campus,Madrid,00:00,30,,18,,otras-discotecas.csv,Vie,Sin anuncio,Otras discotecas
+2026-12-18,PERRAERA,Cristo Social Club,Madrid,00:00,12,LISTA GRATIS HASTA 01:30,18,,otras-discotecas.csv,Vie,General,Otras discotecas
+2026-12-18,Viernes BONDED,Bonded,Madrid,00:00,20,CHICAS GRATIS HASTA 01:00,20,,otras-discotecas.csv,Vie,Solo chicas,Otras discotecas
+2026-12-18,VIERNES MON - IL MONDO DI MON,Mon,Madrid,23:45,15,,18,,otras-discotecas.csv,Vie,Sin anuncio,Otras discotecas
+2026-12-18,VIERNES POSH ⭐️,Posh,Madrid,23:45,15,,18,,otras-discotecas.csv,Vie,Sin anuncio,Otras discotecas
+2026-12-19,B12 - ENTRADAS,B12,Madrid,00:00,20,,18,,otras-discotecas.csv,Sáb,Sin anuncio,Otras discotecas
+2026-12-19,PERRAERA,Cristo Social Club,Madrid,00:00,12,LISTA GRATIS HASTA 01:30,18,,otras-discotecas.csv,Sáb,General,Otras discotecas
+2026-12-19,Sábado BONDED CLUB,Bonded,Madrid,00:00,15,LISTA GRATIS HASTA 01:00,21,REGGAETON | HITS,otras-discotecas.csv,Sáb,General,Otras discotecas
+2026-12-19,TARDEO RITA LA BAILAORA,Bonded,Madrid,18:00,14,,18,REGGAETON | HITS,otras-discotecas.csv,Sáb,Sin anuncio,Otras discotecas
+2026-12-19,TARDEO RUMBATON,Cristo Social Club,Madrid,18:00,,,18,,otras-discotecas.csv,Sáb,Sin anuncio,Otras discotecas
+2026-12-19,CHRISTMAS FEST,Epoka The Club,Madrid,23:30,25,,18,,otras-discotecas.csv,Sáb,Sin anuncio,Otras discotecas
+2026-12-19,SÁBADO MON - IL MONDO DI MON,Mon,Madrid,23:45,15,,18,,otras-discotecas.csv,Sáb,Sin anuncio,Otras discotecas
+2026-12-19,SÁBADO POSH ⭐️,Posh,Madrid,23:45,10,CHICAS GRATIS HASTA 01:00,18,,otras-discotecas.csv,Sáb,Solo chicas,Otras discotecas
+2026-12-20,Domingo Bonded,Bonded,Madrid,00:00,12,LISTA GRATIS HASTA 01:30,18,,otras-discotecas.csv,Dom,General,Otras discotecas
+2026-12-20,SUNDAY HOUSE CLUB,Bonded,Madrid,18:00,,LISTA GRATIS HASTA 20:00,18,PROGRESSIVE-HOUSE,otras-discotecas.csv,Dom,General,Otras discotecas
+2026-12-20,DOMINGO MON - MOCOLOCO COPAS A 2€,Mon,Madrid,23:45,15,,18,,otras-discotecas.csv,Dom,Sin anuncio,Otras discotecas
+2026-12-21,LUNES MON - MOCOLOCO COPAS A 2€,Mon,Madrid,23:45,15,,18,,otras-discotecas.csv,Lun,Sin anuncio,Otras discotecas
+2026-12-22,B12 - ENTRADAS,B12,Madrid,00:00,50,,18,,otras-discotecas.csv,Mar,Sin anuncio,Otras discotecas
+2026-12-22,CHAMÁN FIN DE EXÁMENES,Chamán,Madrid,00:00,15,CHICAS GRATIS HASTA 01:00,18,,otras-discotecas.csv,Mar,Solo chicas,Otras discotecas
+2026-12-22,CHANGO FIN EXÁMENES ONLYNIGHTS x BNM,Changó Club,Madrid,00:00,20,,18,,otras-discotecas.csv,Mar,Sin anuncio,Otras discotecas
+2026-12-22,FIN DE EXAMENES WLR x BNM & ONLYNIGHTS,Sala La Riviera,Madrid,00:30,,,18,,otras-discotecas.csv,Mar,Sin anuncio,Otras discotecas
+2026-12-22,MARTES MON - FIN DE EXÁMENES COPAS A 2€,Mon,Madrid,23:45,15,,18,,otras-discotecas.csv,Mar,Sin anuncio,Otras discotecas
+2026-12-23,B12 - ENTRADAS,B12,Madrid,00:00,50,,18,,otras-discotecas.csv,Mié,Sin anuncio,Otras discotecas
+2026-12-23,MIÉRCOLES MON - MOCOLOCO COPAS A 2€,Mon,Madrid,23:45,15,,18,,otras-discotecas.csv,Mié,Sin anuncio,Otras discotecas
+2026-12-24,BONDED x Spotted,Bonded,Madrid,00:00,10,LISTA GRATIS HASTA 01:00,18,,otras-discotecas.csv,Jue,General,Otras discotecas
+2026-12-24,NOCHEBUENA COPAS 2€ MON MADRID,Mon,Madrid,23:45,15,,18,,otras-discotecas.csv,Jue,Sin anuncio,Otras discotecas
+2026-12-25,AURA,Changó Club,Madrid,00:00,20,,18,,otras-discotecas.csv,Vie,Sin anuncio,Otras discotecas
+2026-12-25,PERRAERA,Cristo Social Club,Madrid,00:00,,LISTA GRATIS HASTA 01:30,18,,otras-discotecas.csv,Vie,General,Otras discotecas
+2026-12-25,Viernes BONDED,Bonded,Madrid,00:00,15,CHICAS GRATIS HASTA 01:00,20,,otras-discotecas.csv,Vie,Solo chicas,Otras discotecas
+2026-12-25,VIERNES MON - NAVIDAD COPAS 2€,Mon,Madrid,23:45,15,,18,,otras-discotecas.csv,Vie,Sin anuncio,Otras discotecas
+2026-12-25,VIERNES POSH ⭐️,Posh,Madrid,23:45,15,CHICAS GRATIS HASTA 01:00,18,,otras-discotecas.csv,Vie,Solo chicas,Otras discotecas
+2026-12-26,PERRAERA,Cristo Social Club,Madrid,00:00,,LISTA GRATIS HASTA 01:30,18,,otras-discotecas.csv,Sáb,General,Otras discotecas
+2026-12-26,Sábado BONDED CLUB,Bonded,Madrid,00:00,15,LISTA GRATIS HASTA 01:00,21,REGGAETON | HITS,otras-discotecas.csv,Sáb,General,Otras discotecas
+2026-12-26,TARDEO RITA LA BAILAORA,Bonded,Madrid,18:00,12,LISTA GRATIS HASTA 19:00,18,REGGAETON | HITS,otras-discotecas.csv,Sáb,General,Otras discotecas
+2026-12-26,TARDEO RUMBATON,Cristo Social Club,Madrid,18:00,,,18,,otras-discotecas.csv,Sáb,Sin anuncio,Otras discotecas
+2026-12-26,SÁBADO MON - NAVIDAD COPAS 2€,Mon,Madrid,23:45,15,,18,,otras-discotecas.csv,Sáb,Sin anuncio,Otras discotecas
+2026-12-26,SÁBADO POSH ⭐️,Posh,Madrid,23:45,10,CHICAS GRATIS HASTA 01:00,18,,otras-discotecas.csv,Sáb,Solo chicas,Otras discotecas
+2026-12-27,Domingo Bonded,Bonded,Madrid,00:00,12,LISTA GRATIS HASTA 01:30,18,TECH-HOUSE,otras-discotecas.csv,Dom,General,Otras discotecas
+2026-12-27,SUNDAY HOUSE CLUB,Bonded,Madrid,18:00,,LISTA GRATIS HASTA 20:00,18,PROGRESSIVE-HOUSE,otras-discotecas.csv,Dom,General,Otras discotecas
+2026-12-31,NOCHEVIEJA MARABU,Marabú,Madrid,00:00,30,,20,,otras-discotecas.csv,Jue,Sin anuncio,Otras discotecas
+2026-12-31,NOCHEVIEJA 2026,Epoka The Club,Madrid,00:30,20,,18,REGGAETON | URBAN,otras-discotecas.csv,Jue,Sin anuncio,Otras discotecas
+2026-12-31,NOCHEVIEJA - CHAMÁN,Chamán,Madrid,00:45,30,,18,,otras-discotecas.csv,Jue,Sin anuncio,Otras discotecas
+2026-12-31,NOCHEVIEJA CATS JUEVES 31dic,Cats,Madrid,00:45,45,,18,,otras-discotecas.csv,Jue,Sin anuncio,Otras discotecas
+2026-12-31,NOCHEVIEJA 2026,Cristo Social Club,Madrid,01:00,45,,18,,otras-discotecas.csv,Jue,Sin anuncio,Otras discotecas
+2026-12-31,NOCHEVIEJA MON MADRID,Mon,Madrid,01:00,50,,18,,otras-discotecas.csv,Jue,Sin anuncio,Otras discotecas
+2026-12-31,NOCHEVIEJA PANDA BNM / ONLYNIGHTS / GOOSE GROUP,Panda,Madrid,01:00,40,,,,otras-discotecas.csv,Jue,Sin anuncio,Otras discotecas
+2027-01-15,AURA,Changó Club,Madrid,00:00,20,CHICAS GRATIS HASTA 01:00,18,,otras-discotecas.csv,Vie,Solo chicas,Otras discotecas
+2027-01-21,CHANGO,Changó Club,Madrid,00:00,15,CHICAS GRATIS HASTA 00:30,18,,otras-discotecas.csv,Jue,Solo chicas,Otras discotecas
+2027-01-22,AURA,Changó Club,Madrid,00:00,20,CHICAS GRATIS HASTA 01:00,18,,otras-discotecas.csv,Vie,Solo chicas,Otras discotecas
+2027-01-28,CHANGO,Changó Club,Madrid,00:00,15,CHICAS GRATIS HASTA 00:30,18,,otras-discotecas.csv,Jue,Solo chicas,Otras discotecas
+2027-01-29,AURA,Changó Club,Madrid,00:00,,CHICAS GRATIS HASTA 01:00,18,,otras-discotecas.csv,Vie,Solo chicas,Otras discotecas

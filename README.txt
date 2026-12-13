@@ -1,7 +1,39 @@
-# AppLinkers
+# Datos scraper y discotecas de Madrid
 
-El programa recorre el calendario dinámico de AppLinkers y guarda diversos datos de los eventos (fecha, nombre de evento, ciudad, hora, precio, condiciones, edad minima, genero de musica) en cinco archivos CSV dentro de `datos_csv`: cuatro de discotecas especícifas (Fitz, Vandido, SAINT CLUB, JOY ESLAVA) y el ultimo con todas las demas ya que sino había muy pocos datos.
+Proyecto de scraping y análisis de eventos de discotecas de Madrid publicados en AppLinkers.
 
-# Razon
+## Contenido
 
-Escogimos AppLinkers porque la mayoría de las páginas con información de discotecas tenian detectores de bots para que no se llenasen las listas gratuitas.
+- `applinkers_scraper.py`: recorre el calendario de AppLinkers y guarda los eventos en CSV.
+- `datos_csv/`: datos actuales del scraper para Fitz, Vandido, SAINT CLUB, JOY ESLAVA y otras discotecas.
+- `analisis.py`: limpia y analiza los CSV; genera tablas y gráficos.
+- `datos_historicos_usados/`: conjunto histórico utilizado para el análisis del proyecto.
+- `resultados/`: tablas CSV y gráficos PNG generados a partir de los datos históricos.
+
+## Dependencias
+
+Instala las dependencias con:
+
+```bash
+pip install -r requirements.txt
+```
+
+## Ejecución
+
+Para recopilar los datos actuales:
+
+```bash
+python applinkers_scraper.py
+```
+
+Para analizar los datos actuales:
+
+```bash
+python analisis.py
+```
+
+Para regenerar los resultados con los datos históricos:
+
+```bash
+python analisis.py --datos datos_historicos_usados --salida resultados
+```
