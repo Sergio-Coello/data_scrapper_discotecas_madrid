@@ -12,7 +12,7 @@ Proyecto de scraping y análisis de eventos de discotecas de Madrid publicados e
 
 ## Dependencias
 
-Instala las dependencias con:
+El proyecto utiliza pandas, Matplotlib y Selenium. Instala las versiones indicadas en `requirements.txt` con:
 
 ```bash
 pip install -r requirements.txt
